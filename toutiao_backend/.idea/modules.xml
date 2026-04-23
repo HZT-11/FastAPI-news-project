@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../../BaiduNetdiskDownload/项目物料/01-接口规范文档/.idea/01-接口规范文档.iml" filepath="$PROJECT_DIR$/../../BaiduNetdiskDownload/项目物料/01-接口规范文档/.idea/01-接口规范文档.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../BaiduNetdiskDownload/项目物料/02-数据库sql文件/.idea/02-数据库sql文件.iml" filepath="$PROJECT_DIR$/../../BaiduNetdiskDownload/项目物料/02-数据库sql文件/.idea/02-数据库sql文件.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/toutiao_backend.iml" filepath="$PROJECT_DIR$/.idea/toutiao_backend.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../BaiduNetdiskDownload/03-前端项目代码/xwzx-news/.idea/xwzx-news.iml" filepath="$PROJECT_DIR$/../../BaiduNetdiskDownload/03-前端项目代码/xwzx-news/.idea/xwzx-news.iml" />
+    </modules>
+  </component>
+</project>
